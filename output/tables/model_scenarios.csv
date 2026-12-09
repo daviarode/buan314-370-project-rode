@@ -1,0 +1,4 @@
+case,age_years,bmi,income_band,race_ethnicity,pred_hba1c_pct,pred_probability,age_in_observed_range,bmi_in_observed_range,income_band_observed,race_observed,extrapolation_flag,prob_outside_0_1,n_rows_income_band,n_rows_race
+1,55,32,Below 1.3,Non-Hispanic Black,6.178141903927447,0.24431981713888964,TRUE,TRUE,TRUE,TRUE,none (all predictor values inside observed range),FALSE,1055,660
+2,55,32,3.5 and above,Non-Hispanic White,5.642485139447226,0.10989111588901973,TRUE,TRUE,TRUE,TRUE,none (all predictor values inside observed range),FALSE,2029,3389
+3,35,24,1.3 to under 3.5,Mexican American,5.615129811176744,0.05388516365232003,TRUE,TRUE,TRUE,TRUE,none (all predictor values inside observed range),FALSE,1876,384
