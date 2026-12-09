@@ -1,0 +1,8 @@
+measure,value
+"actual no, predicted no",4887
+"actual no, predicted yes",1
+"actual yes, predicted no",797
+"actual yes, predicted yes",1
+total rows,5686
+share classified correctly (cutoff 0.5),0.859655293703834
+share correct always guessing majority category (no),0.859655293703834
