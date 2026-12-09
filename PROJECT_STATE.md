@@ -13,13 +13,16 @@
 - Draft instructor email: context/email_to_levkoff_DRAFT.md.
 
 ## Next
-1. Student fills in "What I expect" in documentation/eda_plan.md (14 sub-questions; may delete rows).
-2. Part 6.2: 05_eda_tables.R → output/tables (counts behind every %, flag < 30), + weighted vs unweighted table (row W); Part 6.4 correlation matrix + heat map.
-3. Part 7 (00_style.R palette + 06_figures.R) and Part 8 (07_models.R) in parallel worktrees (Sonnet), merged by Opus.
-4. Every push needs the student's OK.
+1. Student (optional, graded): "What I expect" / "What I found" in documentation/eda_plan.md, own words.
+2. Student writes slope interpretations from documentation/model_results.md (numbers only there).
+3. Reviewer critique (Sonnet) of figures + models before the write-up.
+4. 08_report_assets.R (numbers.tex + .tex tables) and LaTeX skeleton; student prose typeset in.
+5. 09_export_html_data.R + docs/index.html (2-control explorer, same colors from docs/colors.json).
+6. Every push needs the student's OK. Agent worktrees in .claude/worktrees/ (merged) await an OK to remove.
 
 ## Milestone status (2026-12-08)
 - M1/M2 done (statements = draft 1 kept per instructor's in-class change; scorecard GO; repo live; provenance).
+- M4 (EDA/figures) and M5 (models) built 2026-12-08: 26 EDA tables, 8 figures (7 forms, 4 with 3+ variables; titles approved by student), OLS + LPM (n = 5,686; 81 lacking BMI left out; all expected signs matched). Not yet pushed.
 - M3 done: data/processed/nhanes_diabetes_adults.{csv,rds} 5,767 x 21; codebook; wrangling log; 43/43 validation. Pushed (c7b1acd).
 
 ## Open questions
@@ -32,3 +35,5 @@
 - NHANES GO (student, 2026-12-08). Stale data/raw/checksums.csv git-ignored (deletion not approved).
 - Course spec overrides the kickoff prompt (layout, OLS-only, no AI-written interpretation). See COURSE_CONTEXT.md §8.
 - NHIS avoided (class dataset). No lme4/glmnet/caret/tidymodels.
+- Model predictors (student, before fitting): age, BMI, income band (ref 3.5+), race/ethnicity (ref NH White); same set for both models; sex left out. Scenarios: the 3 in model_plan.md kept.
+- Heat map restyled with project theme (student OK).

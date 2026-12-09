@@ -532,4 +532,4 @@ All pairs, screen vs now:
 
 ## Heat map
 
-Saved: `output/figures/fig_corr_heatmap.png` and `.pdf` (6.5 in wide). Title is a neutral placeholder.
+Saved: `output/figures/fig_corr_heatmap.png` and `.pdf` (6.5 in wide). Title from documentation/figure_titles.csv.

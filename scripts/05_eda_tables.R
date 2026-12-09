@@ -233,24 +233,28 @@ lab <- c(age_years = "Age at screening (years)", bmi = "Body mass index (kg/m2)"
          insured = "Covered by health insurance (1 = yes)", usual_care = "Has a routine place for healthcare (1 = yes)")
 long <- as_tibble(as.data.frame(as.table(R), responseName = "r")) %>% rename(v1 = Var1, v2 = Var2) %>%
   mutate(v1 = factor(v1, levels = names(cv)), v2 = factor(v2, levels = rev(names(cv))), text = sprintf("%.2f", r))
+# Styled with the shared project theme; title read from documentation/figure_titles.csv (student-approved).
+source(here("scripts", "00_style.R"))
+hm_t <- readr::read_csv(here("documentation", "figure_titles.csv"), show_col_types = FALSE) %>% filter(figure == "fig_corr_heatmap")
+if (nrow(hm_t) != 1) stop("documentation/figure_titles.csv needs one row for fig_corr_heatmap")
+lab_short <- c(age_years = "Age (years)", bmi = "BMI (kg/m2)", income_poverty_ratio = "Income-to-poverty ratio",
+               hba1c_pct = "HbA1c (%)", diagnosed = "Diagnosed (1 = yes)", female = "Female (1 = yes)",
+               insured = "Insured (1 = yes)", usual_care = "Usual place of care (1 = yes)")
 p <- ggplot(long, aes(v1, v2, fill = r)) + geom_tile(colour = "white", linewidth = 0.6) +
-  geom_text(aes(label = text, colour = abs(r) > 0.6), size = 2.6, show.legend = FALSE) +
+  geom_text(aes(label = text, colour = abs(r) > 0.6), size = 3.3, show.legend = FALSE) +
   scale_colour_manual(values = c("FALSE" = "grey15", "TRUE" = "white")) +
   scale_fill_gradient2(low = "#2166AC", mid = "white", high = "#B35806", midpoint = 0, limits = c(-1, 1), name = "Pearson r") +
-  scale_x_discrete(labels = function(x) str_wrap(lab[x], 11), position = "top") +
-  scale_y_discrete(labels = function(x) str_wrap(lab[x], 24)) +
+  scale_x_discrete(labels = function(x) lab_short[x]) +
+  scale_y_discrete(labels = function(x) lab_short[x]) +
   coord_fixed() +
-  labs(title = "Correlation matrix of key variables", x = NULL, y = NULL,
-       caption = "Source: CDC NHANES Aug 2021–Aug 2023; adults 20+ with an HbA1c result (N = 5,767); pairwise complete observations.") +
-  theme_minimal(base_size = 8) +
-  theme(plot.background = element_rect(fill = "white", colour = NA), panel.background = element_rect(fill = "white", colour = NA),
-        panel.grid = element_line(colour = "grey90", linewidth = 0.3), axis.text.x = element_text(size = 5.5, vjust = 0),
-        axis.text.y = element_text(size = 6.5), plot.title = element_text(face = "bold", size = 10),
-        plot.caption = element_text(size = 5.5, hjust = 0, colour = "grey30"), plot.title.position = "plot", plot.caption.position = "plot",
-        legend.key.height = unit(0.9, "cm"), legend.title = element_text(size = 7), legend.text = element_text(size = 6))
-ggsave(here("output", "figures", "fig_corr_heatmap.png"), p, width = 6.5, height = 5.6, dpi = 300, bg = "white")
-ggsave(here("output", "figures", "fig_corr_heatmap.pdf"), p, width = 6.5, height = 5.6, bg = "white", device = function(file, width, height, ...) grDevices::pdf(file, width = width, height = height, encoding = "WinAnsi.enc"))
-md("", "## Heat map", "", "Saved: `output/figures/fig_corr_heatmap.png` and `.pdf` (6.5 in wide). Title is a neutral placeholder.")
+  labs(title = str_wrap(hm_t$title, 60), subtitle = if (is.na(hm_t$subtitle)) NULL else str_wrap(hm_t$subtitle, 80), x = NULL, y = NULL,
+       caption = str_wrap("Source: CDC NHANES, August 2021 to August 2023; adults 20 and older with an HbA1c result (N = 5,767); pairwise complete observations, n = 4,960 to 5,767 per pair. 0/1 variables are coded as labeled.", 95)) +
+  theme_project(base_size = 11) +
+  theme(panel.grid = element_blank(), axis.text.x = element_text(size = 9.5, angle = 40, hjust = 1, vjust = 1), axis.text.y = element_text(size = 9.5),
+        legend.key.height = unit(1.1, "cm"))
+ggsave(here("output", "figures", "fig_corr_heatmap.png"), p, width = 6.5, height = 6.6, dpi = 300, bg = "white")
+ggsave(here("output", "figures", "fig_corr_heatmap.pdf"), p, width = 6.5, height = 6.6, bg = "white", device = function(file, width, height, ...) grDevices::pdf(file, width = width, height = height, encoding = "WinAnsi.enc"))
+md("", "## Heat map", "", "Saved: `output/figures/fig_corr_heatmap.png` and `.pdf` (6.5 in wide). Title from documentation/figure_titles.csv.")
 
 writeLines(md_out, here("documentation", "eda_results.md"))
 message("05_eda_tables.R: wrote ", length(list.files(tab_dir, "^eda.*csv$")), " tables, heat map, documentation/eda_results.md")
