@@ -1,0 +1,14 @@
+# run_all.R: master script. Runs every numbered script in order from a clean session.
+# Usage (from the project folder):  Rscript run_all.R
+if (file.exists("renv/activate.R")) source("renv/activate.R")
+scripts <- c(
+  "01_download.R", "01b_inspect_and_screen.R"
+)
+t0 <- Sys.time()
+for (s in scripts) {
+  message(sprintf("[%s] running %s", format(Sys.time(), "%H:%M:%S"), s))
+  callr_env <- new.env()
+  sys.source(file.path("scripts", s), envir = callr_env)
+  message(sprintf("  done: %s", s))
+}
+message(sprintf("All scripts finished in %.1f seconds.", as.numeric(difftime(Sys.time(), t0, units = "secs"))))

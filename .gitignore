@@ -1,0 +1,37 @@
+# Course intake materials (instructor's files, not for republication)
+context/
+# Scratch trials
+scratch/*
+!scratch/.gitkeep
+# R / renv
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+renv/local/
+# LaTeX build leftovers
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+report/static/*.pdf
+report/*.zip
+# OS clutter
+.DS_Store
+# Secrets
+.env
+*.pem
+*credentials*
+*.key
+# Claude local settings
+.claude/settings.local.json
+# Large files (>50 MB) are listed here by name when they occur
+
+# Script-written checksum copy left in data/raw on 2026-12-08 (the record now lives in documentation/raw_checksums.csv)
+data/raw/checksums.csv
