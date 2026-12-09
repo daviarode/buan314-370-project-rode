@@ -2,14 +2,16 @@
 
 ## Three business problem statements (student's own words)
 
+_Draft 1 (2026-12-08), student's words, verbatim:_
+
 ### Descriptive
-_TBD: written by the student._
+correlation between diabetes diagnosis rates and treatments with socioeconomic factors.
 
 ### Predictive
-_TBD: written by the student._
+trying to forecast whether or not a person will have diabetes and get diagnosed and receive treatment based on those factors.
 
 ### Prescriptive
-_TBD: written by the student._
+better health insurance policies and optimize that based on socioeconomic factors
 
 ## Five-part check
 
