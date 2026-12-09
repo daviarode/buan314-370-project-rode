@@ -13,10 +13,14 @@
 - Draft instructor email: context/email_to_levkoff_DRAFT.md.
 
 ## Next
-1. Student writes the three problem statements (own words) into documentation/proposal.md → Prompt 1.4 list-only critique → student revises. That completes Milestones 1–2.
-2. Student sends context/email_to_levkoff_DRAFT.md (deadline and where to submit).
-3. Part 5 (Thu 12/10): 02_audit.R; cleaning plan with a "My decision" column. Decisions needed: borderline DIQ010 (213); population = 20+ with HbA1c; income bands + missing group (738); HUQ030 "more than one place" (57); refused/don't-know codes; INDFMPIR capped at 5.
+1. Student fills in "What I expect" in documentation/eda_plan.md (14 sub-questions; may delete rows).
+2. Part 6.2: 05_eda_tables.R → output/tables (counts behind every %, flag < 30), + weighted vs unweighted table (row W); Part 6.4 correlation matrix + heat map.
+3. Part 7 (00_style.R palette + 06_figures.R) and Part 8 (07_models.R) in parallel worktrees (Sonnet), merged by Opus.
 4. Every push needs the student's OK.
+
+## Milestone status (2026-12-08)
+- M1/M2 done (statements = draft 1 kept per instructor's in-class change; scorecard GO; repo live; provenance).
+- M3 done: data/processed/nhanes_diabetes_adults.{csv,rds} 5,767 x 21; codebook; wrangling log; 43/43 validation. Pushed (c7b1acd).
 
 ## Open questions
 - Student's full name (README/report) still pending; Overleaf account exists?
