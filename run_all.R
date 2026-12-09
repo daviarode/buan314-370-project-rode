@@ -2,7 +2,7 @@
 # Usage (from the project folder):  Rscript run_all.R
 if (file.exists("renv/activate.R")) source("renv/activate.R")
 scripts <- c(
-  "01_download.R", "01b_inspect_and_screen.R", "02_audit.R"
+  "01_download.R", "01b_inspect_and_screen.R", "02_audit.R", "03_clean.R", "03b_codebook.R", "04_validate.R"
 )
 t0 <- Sys.time()
 for (s in scripts) {
