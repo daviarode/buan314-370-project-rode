@@ -1,0 +1,6 @@
+{
+  "income_band": ["#4B0F6B", "#2F7FBF", "#A3A500", "#9A9A9A"],
+  "race_ethnicity": ["#E69F00", "#CC79A7", "#56B4E9", "#D55E00", "#009E73", "#0072B2"],
+  "diagnosed": ["#9DB4C0", "#B2182B"],
+  "neutral": ["#6B7785", "#222222"]
+}
