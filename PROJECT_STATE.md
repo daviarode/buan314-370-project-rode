@@ -18,7 +18,7 @@
 3. Reviewer critique (Sonnet) of figures + models before the write-up.
 4. 08_report_assets.R (numbers.tex + .tex tables) and LaTeX skeleton; student prose typeset in.
 5. 09_export_html_data.R + docs/index.html (2-control explorer, same colors from docs/colors.json).
-6. Every push needs the student's OK. Agent worktrees in .claude/worktrees/ (merged) await an OK to remove.
+6. Every push needs the student's OK. Agent worktrees removed 2026-12-08 (student OK).
 
 ## Milestone status (2026-12-08)
 - M1/M2 done (statements = draft 1 kept per instructor's in-class change; scorecard GO; repo live; provenance).
