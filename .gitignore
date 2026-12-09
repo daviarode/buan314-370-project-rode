@@ -35,3 +35,6 @@ report/*.zip
 
 # Script-written checksum copy left in data/raw on 2026-12-08 (the record now lives in documentation/raw_checksums.csv)
 data/raw/checksums.csv
+
+# Agent worktrees
+.claude/worktrees/
