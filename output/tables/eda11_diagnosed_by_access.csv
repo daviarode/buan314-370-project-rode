@@ -1,0 +1,7 @@
+by_variable,level,n_group,n_denominator,n_diagnosed,share_diagnosed,pct_diagnosed,flag_small_n
+insured,Yes,5283,5283,779,0.14745409805035017,14.7,FALSE
+insured,No,475,475,39,0.08210526315789474,8.2,FALSE
+insured,Missing,9,9,1,0.1111111111111111,11.1,TRUE
+usual_place_of_care,Yes,5128,5128,784,0.15288611544461778,15.3,FALSE
+usual_place_of_care,No,638,638,35,0.054858934169279,5.5,FALSE
+usual_place_of_care,Missing,1,1,0,0,0,TRUE

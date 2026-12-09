@@ -1,0 +1,3 @@
+level,n_group,n_denominator,n_diagnosed,share_diagnosed,pct_diagnosed,flag_small_n
+Not reported,738,738,109,0.14769647696476965,14.8,FALSE
+Reported (any band),5029,5029,710,0.14118114933386358,14.1,FALSE

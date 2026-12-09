@@ -1,0 +1,7 @@
+level,n_group,n_denominator,n_diagnosed,share_diagnosed,pct_diagnosed,flag_small_n
+Mexican American,389,389,67,0.17223650385604114,17.2,FALSE
+Other Hispanic,588,588,89,0.15136054421768708,15.1,FALSE
+Non-Hispanic White,3427,3427,423,0.12343157280420193,12.3,FALSE
+Non-Hispanic Black,683,683,135,0.19765739385065886,19.8,FALSE
+Non-Hispanic Asian,315,315,38,0.12063492063492064,12.1,FALSE
+Other Race - Including Multi-Racial,365,365,67,0.18356164383561643,18.4,FALSE

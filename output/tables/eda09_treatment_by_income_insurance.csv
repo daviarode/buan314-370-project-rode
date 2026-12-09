@@ -1,0 +1,15 @@
+outcome,by_variable,level,n_group,n_denominator,n_treated,share_treated,pct_treated,flag_small_n
+any_medication,income_band,Below 1.3,200,200,162,0.81,81,FALSE
+any_medication,income_band,1.3 to under 3.5,300,300,258,0.86,86,FALSE
+any_medication,income_band,3.5 and above,210,208,177,0.8509615384615384,85.1,FALSE
+any_medication,income_band,Not reported,109,109,97,0.8899082568807339,89,FALSE
+any_medication,insured,Yes,779,777,664,0.8545688545688546,85.5,FALSE
+any_medication,insured,No,39,39,29,0.7435897435897436,74.4,FALSE
+any_medication,insured,Missing,1,1,1,1,100,TRUE
+insulin,income_band,Below 1.3,200,200,74,0.37,37,FALSE
+insulin,income_band,1.3 to under 3.5,300,300,96,0.32,32,FALSE
+insulin,income_band,3.5 and above,210,210,56,0.26666666666666666,26.7,FALSE
+insulin,income_band,Not reported,109,109,36,0.3302752293577982,33,FALSE
+insulin,insured,Yes,779,779,250,0.3209242618741977,32.1,FALSE
+insulin,insured,No,39,39,11,0.28205128205128205,28.2,FALSE
+insulin,insured,Missing,1,1,1,1,100,TRUE

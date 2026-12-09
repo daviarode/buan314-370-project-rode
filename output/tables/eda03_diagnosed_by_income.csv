@@ -1,0 +1,5 @@
+level,n_group,n_denominator,n_diagnosed,share_diagnosed,pct_diagnosed,flag_small_n
+Below 1.3,1081,1081,200,0.18501387604070305,18.5,FALSE
+1.3 to under 3.5,1899,1899,300,0.1579778830963665,15.8,FALSE
+3.5 and above,2049,2049,210,0.10248901903367497,10.2,FALSE
+Not reported,738,738,109,0.14769647696476965,14.8,FALSE

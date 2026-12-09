@@ -1,0 +1,3 @@
+threshold,n_group,n_denominator,n_at_or_above,share_at_or_above,pct_at_or_above,flag_small_n
+hba1c_pct >= 5.7,5767,5767,2299,0.39864747702444947,39.9,FALSE
+hba1c_pct >= 6.5,5767,5767,721,0.1250216750476851,12.5,FALSE

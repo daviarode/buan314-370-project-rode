@@ -1,0 +1,6 @@
+variable_1,variable_2,r,r_rounded,n_pairwise,flag_small_n
+hba1c_pct,diagnosed,0.61572124156026,0.62,5767,FALSE
+insured,usual_care,0.28611137596509345,0.29,5757,FALSE
+age_years,hba1c_pct,0.24184028689187487,0.24,5767,FALSE
+age_years,diagnosed,0.21986726147444233,0.22,5767,FALSE
+age_years,usual_care,0.20864941691411523,0.21,5766,FALSE
