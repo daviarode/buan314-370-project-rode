@@ -1,4 +1,4 @@
-# PROJECT_STATE (updated 2026-12-08, late session 1)
+# PROJECT_STATE (updated 2026-12-08, end of session 1)
 
 ## Done
 - Environment: R 4.6.1, git 2.39. Installed R pkgs renv, janitor, plotly, here, kableExtra, jsonlite, digest. TinyTeX at ~/Library/TinyTeX (pdflatex works).
@@ -13,16 +13,18 @@
 - Draft instructor email: context/email_to_levkoff_DRAFT.md.
 
 ## Next
-1. User: go/no-go on scorecard; OK to delete stale data/raw/checksums.csv; GitHub username + commit name/email + last name; run gh auth login.
-2. First commit, create public repo buan314-370-project-<lastname> (ask), push.
-3. User writes 3 problem statements → Prompt 1.4 list-only critique → proposal.md (Milestone 1–2 done).
-4. Part 5 (Thu 12/10): 02_audit.R, cleaning plan with 'My decision' column (decisions: borderline DIQ010; age 20+ & HbA1c non-missing; income bands + missing group; HUQ030 'more than one place'; refused/don't know codes).
+1. Student writes the three problem statements (own words) into documentation/proposal.md → Prompt 1.4 list-only critique → student revises. That completes Milestones 1–2.
+2. Student sends context/email_to_levkoff_DRAFT.md (deadline and where to submit).
+3. Part 5 (Thu 12/10): 02_audit.R; cleaning plan with a "My decision" column. Decisions needed: borderline DIQ010 (213); population = 20+ with HbA1c; income bands + missing group (738); HUQ030 "more than one place" (57); refused/don't-know codes; INDFMPIR capped at 5.
+4. Every push needs the student's OK.
 
 ## Open questions
-- GitHub username / account; Overleaf account exists?
+- Student's full name (README/report) still pending; Overleaf account exists?
 - Exact due time and submission location (Canvas has no assignment) → draft email to Dr. Levkoff.
 - Chrome blocked a second automatic download (case-study R examples + Overleaf guide HTML); optional.
 
 ## Decisions
+- Repo: https://github.com/daviarode/buan314-370-project-rode (public), git identity daviarode / noreply email. Raw NHANES files committed (student chose to keep them in).
+- NHANES GO (student, 2026-12-08). Stale data/raw/checksums.csv git-ignored (deletion not approved).
 - Course spec overrides the kickoff prompt (layout, OLS-only, no AI-written interpretation). See COURSE_CONTEXT.md §8.
 - NHIS avoided (class dataset). No lme4/glmnet/caret/tidymodels.
