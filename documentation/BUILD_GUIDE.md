@@ -64,7 +64,7 @@ Each step lists its course part, what was made, your decision, and how it was ch
 **Data (Part 2)**
 - **Made:**
   - Found NHANES August 2021 – August 2023 at CDC.
-  - Downloaded 7 files: demographics, diabetes questions, HbA1c, body measures, insurance, health care use, and medical conditions.
+  - Downloaded 7 files: demographics, diabetes questions, HbA1c, body measures, insurance, health care use, and medical conditions. The last one is not used in the analysis.
   - Wrote the provenance record and the scorecard, which recommended GO with 2 concerns.
 - **Your decision:** GO.
 - **Checks:**
@@ -87,7 +87,7 @@ Each step lists its course part, what was made, your decision, and how it was ch
   - "Refused" answers are set to missing, keeping the rows.
 - **Result:** 11,933 people → 7,809 adults aged 20+ → **5,767** adults with an HbA1c result.
 - **Checks:**
-  - The script stops if any count differs from the plan. It stopped twice, and both times you decided the fix.
+  - The script stops if any count differs from the plan. It stopped once (step 9, insurance answers), and you decided the fix.
   - 43 of 43 validation checks pass.
   - The main counts were re-checked independently.
 

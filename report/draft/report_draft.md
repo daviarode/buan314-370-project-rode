@@ -66,11 +66,12 @@ This is an invented bike-share case from the course handout. It isn't about your
 - **Course asks for:** source and provenance in a paragraph; what one row is; size and coverage; a short table of the key variables. The assistant builds the table from the codebook.
 - **Facts** (`documentation/data_provenance.md`, `codebook.md`, `wrangling_log.md`):
   - **Source:** CDC National Center for Health Statistics, NHANES, August 2021 – August 2023 cycle, used under the NCHS Data User Agreement.
-  - **Files:** seven, joined one-to-one on the person ID: demographics, diabetes questionnaire, HbA1c lab, body measures, health insurance, health care use, medical conditions.
+  - **Files:** six, joined one-to-one on the person ID: demographics, diabetes questionnaire, HbA1c lab, body measures, health insurance, health care use. (A seventh, medical conditions, was downloaded but not used.)
+  - **Coverage (CDC's words):** the "U.S. civilian noninstitutionalized population".
   - **One row** = one person.
   - **Size:** 11,933 people in the raw files; 5,767 adults in the analysis file, with 21 columns.
   - **Key variables:** age, sex, race/ethnicity (6 groups), income-to-poverty ratio and band, BMI, insurance, usual place of care, diagnosed, HbA1c %, medication, HbA1c under 7%.
-  - **Survey weights:** NHANES samples some groups more heavily on purpose. The weighted share diagnosed is 11.7%, against 14.2% unweighted (`output/tables/edaW_weighted_vs_unweighted.csv`). The figures and models are unweighted.
+  - **Survey weights:** CDC says its sample weights should be used for all analyses of this cycle. CDC also says this cycle did *not* oversample by race, Hispanic origin or income, so some groups are smaller than in past cycles (`data/raw/DEMO_L.htm`). The weighted share diagnosed is 11.7%, against 14.2% unweighted (`output/tables/edaW_weighted_vs_unweighted.csv`). The figures and models are unweighted.
 - **Questions to answer:** Who does the survey cover? Check the CDC description in `data_provenance.md`.
 - ✍️ **YOUR TEXT:**
 
@@ -272,6 +273,8 @@ This is an invented bike-share case from the course handout. It isn't about your
   - Small groups: 39 uninsured diagnosed, 38 Non-Hispanic Asian diagnosed.
   - Fit was measured on the same rows the models were built on (no test set; the course rule).
   - Linear probability predictions below 0.
+  - The confidence intervals in 5.1 come from ordinary regression and ignore the survey's weights and clustered design.
+  - No oversampling by race, Hispanic origin or income in this cycle, so CDC warns of less precision for some groups.
 - ✍️ **YOUR TEXT:**
 
 ---

@@ -1,4 +1,8 @@
-# PROJECT_STATE (updated 2026-12-08, end of session 1)
+# PROJECT_STATE (updated 2026-12-20)
+
+**DEADLINE RISK:** the working due date (Mon 12/14) has passed and was never confirmed. Late work scores zero unless excused in advance. Student to ask Dr. Levkoff.
+
+**Student is now writing**, following a private checklist (context/MY_CHECKLIST.md): proposal five-part table, eda_plan columns, report/draft/report_draft.md (21 slots), postmortem, recording.
 
 ## Done
 - Environment: R 4.6.1, git 2.39. Installed R pkgs renv, janitor, plotly, here, kableExtra, jsonlite, digest. TinyTeX at ~/Library/TinyTeX (pdflatex works).
@@ -22,10 +26,11 @@
 
 ## Milestone status (2026-12-08)
 - M1/M2 done (statements = draft 1 kept per instructor's in-class change; scorecard GO; repo live; provenance).
-- M4 (EDA/figures) and M5 (models) built 2026-12-08: 26 EDA tables, 8 figures (7 forms, 4 with 3+ variables; titles approved by student), OLS + LPM (n = 5,686; 81 lacking BMI left out; all expected signs matched). Not yet pushed.
+- M4 (EDA/figures) and M5 (models) built 2026-12-08: 26 EDA tables, 8 figures (7 forms, 4 with 3+ variables; titles approved by student), OLS + LPM (n = 5,686; 81 lacking BMI left out; all expected signs matched). Pushed 2026-12-08.
 - M3 done: data/processed/nhanes_diabetes_adults.{csv,rds} 5,767 x 21; codebook; wrangling log; 43/43 validation. Pushed (c7b1acd).
 
 ## Open questions
+- To clear before submission: license and citation UNVERIFIED (data_provenance.md); wt_phlebotomy unit UNDOCUMENTED (codebook.md). Fresh-copy test not run.
 - Student's full name (README/report) still pending; Overleaf account exists?
 - Exact due time and submission location (Canvas has no assignment) → draft email to Dr. Levkoff.
 - Chrome blocked a second automatic download (case-study R examples + Overleaf guide HTML); optional.
