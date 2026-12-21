@@ -1,0 +1,38 @@
+% Static report. Text comes from text/ (the student's words), numbers from numbers.tex, tables from tables/.
+% All three are written by scripts/08_report_assets.R. Compile with pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,array,booktabs,longtable,graphicx,xcolor,float}
+\usepackage[numbers]{natbib}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}\setlength{\abovecaptionskip}{4pt}\setlength{\belowcaptionskip}{4pt}
+\setlength{\textfloatsep}{10pt plus 3pt}\setlength{\intextsep}{8pt plus 3pt}\setlength{\floatsep}{8pt plus 3pt}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}\setcounter{totalnumber}{4}
+\newcommand{\blankslot}[1]{\textcolor{red}{[Student text to come: #1]}}
+\newcommand{\fig}[4]{\begin{figure}[htbp]\centering\includegraphics[width=#1\textwidth]{#2}\caption{#3}\label{fig:#4}\end{figure}}
+\input{numbers}
+\input{text/title}
+\begin{document}
+\input{sections/titlepage}
+\input{sections/executive}
+\input{sections/problem}
+\input{sections/data}
+\input{sections/preparation}
+\input{sections/exploration}
+\input{sections/models}
+\input{sections/findings}
+\input{sections/limitations}
+\input{sections/nextsteps}
+\bibliographystyle{plainnat}
+\nocite{nhanes}
+\bibliography{references}
+\input{text/refs_extra}
+\appendix
+\input{sections/appendices}
+\end{document}

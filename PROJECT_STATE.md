@@ -16,13 +16,16 @@
 - Part 4/2: scripts/01_download.R + 01b_inspect_and_screen.R; data/raw has 7 XPT + 7 HTM; provenance, inspection, correlation screen, scorecard evidence (proposed: GO, 2 concerns).
 - Draft instructor email: context/email_to_levkoff_DRAFT.md.
 
+## Built 2026-12-20 (report, web page, README)
+- `scripts/00_draft.R` reads the student's text from `report/draft/report_draft.md` by comparing it with `scripts/templates/report_draft_template.md` (do not edit the template). `08_report_assets.R` fills `report/static/`; `09_export_html_data.R` fills `docs/index.html` and the README blocks. After any writing: run 08 and 09, compile, check.
+- `report/static/main.tex` compiles locally with no errors. With about 2,400 words of test text it is 14 pages including the title page (limit 10-14), so there is little room beyond that.
+- `docs/index.html`: 11 redrawn figures (4 interactive) and the explorer. 19 independent checks of page and report numbers passed. Checked at phone and desktop width.
+- License, citation and weight unit settled from CDC pages. Helper-model instructions exported to `documentation/delegated_prompts.md`.
+
 ## Next
-1. Student (optional, graded): "What I expect" / "What I found" in documentation/eda_plan.md, own words.
-2. Student writes slope interpretations from documentation/model_results.md (numbers only there).
-3. Reviewer critique (Sonnet) of figures + models before the write-up.
-4. 08_report_assets.R (numbers.tex + .tex tables) and LaTeX skeleton; student prose typeset in.
-5. 09_export_html_data.R + docs/index.html (2-control explorer, same colors from docs/colors.json).
-6. Every push needs the student's OK. Agent worktrees removed 2026-12-08 (student OK).
+1. Student: 21 slots in the draft, full name, proposal five-part table, eda_plan columns, postmortem (no AI).
+2. Student approval still needed: titles of the three model figures (figure_titles.csv), web-page plan, push, GitHub Pages (main, /docs).
+3. Then: list-only review (Prompts 6.3, 8.5), number audit (10.2), Overleaf upload and PDF into `report/`, fresh-copy test (9.3), published-page check (11.6), evidence tally (13.1).
 
 ## Milestone status (2026-12-08)
 - M1/M2 done (statements = draft 1 kept per instructor's in-class change; scorecard GO; repo live; provenance).
@@ -30,7 +33,7 @@
 - M3 done: data/processed/nhanes_diabetes_adults.{csv,rds} 5,767 x 21; codebook; wrangling log; 43/43 validation. Pushed (c7b1acd).
 
 ## Open questions
-- To clear before submission: license and citation UNVERIFIED (data_provenance.md); wt_phlebotomy unit UNDOCUMENTED (codebook.md). Fresh-copy test not run.
+- Fresh-copy test not run (needs a push first).
 - Student's full name (README/report) still pending; Overleaf account exists?
 - Exact due time and submission location (Canvas has no assignment) → draft email to Dr. Levkoff.
 - Chrome blocked a second automatic download (case-study R examples + Overleaf guide HTML); optional.

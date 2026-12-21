@@ -1,0 +1,25 @@
+\section{Predictive models}
+Both models are linear regressions fitted to the same \NModel{} adults; the \NNoBmi{} with no BMI are left out. The predictors are age, BMI, income-to-poverty band and race/ethnicity.
+
+\subsection{Regression problem: HbA1c}
+\input{text/s5-1}
+
+The fitted equation is below, with each group term equal to 1 for people in that group and 0 otherwise. Table~\ref{tab:slopes} gives the slopes, and Figures~\ref{fig:pva} and~\ref{fig:resid} show the fit. $R^2$ is \RsqOne{}, and the root mean squared error is \Rmse{} percentage points of HbA1c.
+\input{tables/equation1}
+\input{tables/slopes}
+\fig{0.52}{fig_m1_pred_vs_actual}{Model 1: predicted against actual HbA1c.}{pva}
+\fig{0.52}{fig_m1_resid_vs_pred}{Model 1: prediction errors against predicted HbA1c.}{resid}
+
+\subsection{Classification problem: ever diagnosed}
+\input{text/s5-2}
+
+The fitted equation is below. Table~\ref{tab:slopes} gives the slopes, Figure~\ref{fig:prob} the predicted probabilities, and Table~\ref{tab:class} the classification. $R^2$ is \RsqTwo{}. Predicted probabilities run from \MinProb{} to \MaxProb{}: \NBelowZero{} (\PctBelowZero{}) are below 0 and \NAboveOne{} are above 1.
+\input{tables/equation2}
+\fig{0.54}{fig_m2_pred_prob_by_actual}{Model 2: predicted probability, by actual diagnosis.}{prob}
+\input{tables/classification}
+
+\subsection{Predictions for example cases}
+\input{text/s5-3}
+
+See Table~\ref{tab:scen}.
+\input{tables/scenarios}

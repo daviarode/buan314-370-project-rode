@@ -107,8 +107,9 @@ show_fig("fig01_hba1c_hist", "SQ1: How is HbA1c distributed, and how many adults
          x = "hba1c_pct (numeric, %)", y = "count of adults per 0.1-point bin (computed by geom_histogram)")
 n_out01 <- t01$n_below_4 + t01$n_above_12
 ymax01 <- max(table(cut(d$hba1c_pct, seq(0, 18, 0.1), right = FALSE)))
+# closed = "left": a value of exactly 5.7 or 6.5 is drawn to the right of its threshold line, matching "at or above"
 p01 <- ggplot(d, aes(hba1c_pct)) +
-  geom_histogram(binwidth = 0.1, boundary = 0, fill = col_neutral, colour = "white", linewidth = 0.1) +
+  geom_histogram(binwidth = 0.1, boundary = 0, closed = "left", fill = col_neutral, colour = "white", linewidth = 0.1) +
   geom_vline(xintercept = c(5.7, 6.5), linetype = "dashed", colour = col_ink, linewidth = 0.6) +
   annotate("text", x = 5.62, y = ymax01 * 0.92, label = "Prediabetes range\nstarts (5.7%)", hjust = 1, vjust = 1, size = 3.7, lineheight = 0.95, colour = col_ink) +
   annotate("text", x = 6.58, y = ymax01 * 0.66, label = "Diabetes\nthreshold (6.5%)", hjust = 0, vjust = 1, size = 3.7, lineheight = 0.95, colour = col_ink) +

@@ -38,3 +38,6 @@ data/raw/checksums.csv
 
 # Agent worktrees
 .claude/worktrees/
+
+# local preview of the unfinished report
+report/draft_preview.pdf

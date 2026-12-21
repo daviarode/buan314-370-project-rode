@@ -23,3 +23,5 @@ Written by `scripts/03_clean.R` (rewritten on every run). One row per step of th
 | 17 | Created hba1c_controlled = 1 if HbA1c < 7 among diagnosed (397 values), 0 if >= 7 (422 values), NA if not diagnosed (4948 values). | (a): an outcome of treatment for the treatment sub-questions | 5,767 | 5,767 | 03_clean.R |
 | 18 | Created possible_undiagnosed = 1 if diagnosed = 0 and HbA1c >= 6.5 (152 values = 1), else 0. | (a): it is the group the screening decision is about (descriptive only; never a predictor) | 5,767 | 5,767 | 03_clean.R |
 | 19 | Kept 21 project columns (renamed to snake_case) out of 73 in the joined file; dropped the rest. | (a): the processed file holds only what the analysis uses; raw files keep everything | 5,767 | 5,767 | 03_clean.R |
+
+Web page data (09_export_html_data.R): no rows dropped and the processed file is unchanged. For three scatter plots on the page only, BMI is rounded to 0.5, predicted HbA1c to 0.05 and errors to 0.1, and people with the same values share a dot with a count (5,686 adults in 1,800, 1,081 and 1,089 dots).

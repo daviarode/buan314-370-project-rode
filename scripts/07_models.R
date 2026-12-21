@@ -5,7 +5,7 @@
 #   All rows of the processed data, no split, no variable selection, no transformations.
 #   Reference categories: income_band = "3.5 and above"; race_ethnicity = "Non-Hispanic White"
 #   (set on a copy inside this script; saved data are unchanged).
-# Inputs:  data/processed/nhanes_diabetes_adults.rds
+# Inputs:  data/processed/nhanes_diabetes_adults.rds; documentation/figure_titles.csv; scripts/00_style.R
 # Outputs: output/tables/model1_estimates.csv, model2_estimates.csv, model_fit.csv,
 #          model2_classification.csv, model_equations.txt, model_scenarios.csv, model_handcheck.csv
 #          output/figures/fig_m1_pred_vs_actual, fig_m1_resid_vs_pred, fig_m2_pred_prob_by_actual (.png and .pdf)
@@ -19,22 +19,15 @@ suppressPackageStartupMessages({
 dir.create(here("output", "tables"), recursive = TRUE, showWarnings = FALSE)
 dir.create(here("output", "figures"), recursive = TRUE, showWarnings = FALSE)
 
-# ---- minimal theme (to be replaced by scripts/00_style.R when it is wired in) ----
-theme_course <- theme_minimal(base_size = 12) +
-  theme(plot.background  = element_rect(fill = "white", colour = NA),
-        panel.background = element_rect(fill = "white", colour = NA),
-        panel.grid.major = element_line(colour = "grey88", linewidth = 0.3),
-        panel.grid.minor = element_blank(),
-        plot.title   = element_text(face = "bold", size = 13),
-        plot.caption = element_text(colour = "grey35", size = 9, hjust = 0),
-        strip.text   = element_text(face = "bold"))
-col_pt <- "#2F5D8A"
-
-save_fig <- function(p, name, height) {
-  ggsave(here("output", "figures", paste0(name, ".png")), p, width = 6.5, height = height,
-         dpi = 300, bg = "white")
-  ggsave(here("output", "figures", paste0(name, ".pdf")), p, width = 6.5, height = height,
-         device = function(file, ...) pdf(file, ..., encoding = "WinAnsi.enc"))
+# ---- shared project style (theme, colors, save_fig) and titles from documentation/figure_titles.csv ----
+source(here("scripts", "00_style.R"))
+theme_course <- theme_project()
+col_pt <- col_neutral
+fig_titles <- readr::read_csv(here("documentation", "figure_titles.csv"), show_col_types = FALSE)
+ttl_m <- function(id) {
+  r <- fig_titles[fig_titles$figure == id, ]
+  if (nrow(r) != 1) stop("documentation/figure_titles.csv needs exactly one row for ", id)
+  list(title = stringr::str_wrap(r$title, 68), subtitle = stringr::str_wrap(r$subtitle, 90))
 }
 
 # ---- data ----
@@ -56,7 +49,7 @@ stopifnot(identical(used_idx, as.integer(names(residuals(m2)))))
 du <- dat[used_idx, ]
 n_used <- nrow(du)
 n_all  <- nrow(dat)
-cap <- sprintf("Source: CDC NHANES Aug 2021–Aug 2023; adults 20+ with HbA1c and BMI (N = %s)",
+cap <- sprintf("Source: CDC NHANES, August 2021 to August 2023; adults 20 and older with HbA1c and BMI (n = %s).",
                format(n_used, big.mark = ","))
 
 # rows left out and the variable responsible
@@ -199,7 +192,7 @@ d1 <- tibble(pred = p1, actual = y1, resid = residuals(m1))
 fig1 <- ggplot(d1, aes(pred, actual)) +
   geom_point(alpha = 0.2, size = 1, colour = col_pt) +
   geom_abline(slope = 1, intercept = 0, colour = "grey25", linetype = "dashed") +
-  labs(title = "Model 1: predicted vs actual HbA1c",
+  labs(title = ttl_m("fig_m1_pred_vs_actual")$title, subtitle = ttl_m("fig_m1_pred_vs_actual")$subtitle,
        x = "Predicted HbA1c (%)", y = "Actual HbA1c (%)", caption = cap) +
   theme_course
 save_fig(fig1, "fig_m1_pred_vs_actual", 5)
@@ -207,7 +200,7 @@ save_fig(fig1, "fig_m1_pred_vs_actual", 5)
 fig2 <- ggplot(d1, aes(pred, resid)) +
   geom_point(alpha = 0.2, size = 1, colour = col_pt) +
   geom_hline(yintercept = 0, colour = "grey25", linetype = "dashed") +
-  labs(title = "Model 1: residuals vs predicted HbA1c",
+  labs(title = ttl_m("fig_m1_resid_vs_pred")$title, subtitle = ttl_m("fig_m1_resid_vs_pred")$subtitle,
        x = "Predicted HbA1c (%)", y = "Residual (actual minus predicted, % points)", caption = cap) +
   theme_course
 save_fig(fig2, "fig_m1_resid_vs_pred", 5)
@@ -216,18 +209,17 @@ d2 <- tibble(pred = p2,
              actual = factor(ifelse(y2 == 1, "Actual: diagnosed (yes)", "Actual: not diagnosed (no)"),
                              levels = c("Actual: not diagnosed (no)", "Actual: diagnosed (yes)")))
 lo <- min(0, floor(min(p2) * 10) / 10); hi <- max(1, ceiling(max(p2) * 10) / 10)
-fig3 <- ggplot(d2, aes(pred, group = actual)) +
-  geom_histogram(aes(y = after_stat(density * 0.05)), binwidth = 0.05, boundary = 0,
-                 fill = col_pt, colour = "white", alpha = 0.9) +
+fig3 <- ggplot(d2, aes(pred, group = actual, fill = actual)) +
+  geom_histogram(aes(y = after_stat(density * 0.05)), binwidth = 0.05, boundary = 0, colour = "white") +
+  scale_fill_manual(values = unname(col_diagnosed), guide = "none") +
   geom_vline(xintercept = c(0, 1), colour = "grey25") +
   geom_vline(xintercept = 0.5, colour = "grey25", linetype = "dashed") +
   facet_wrap(~ actual, ncol = 1) +
   scale_x_continuous(breaks = c(0, 0.25, 0.5, 0.75, 1), limits = c(lo - 0.05, hi + 0.05)) +
   scale_y_continuous(labels = scales::percent_format(accuracy = 1)) +
-  labs(title = "Model 2: predicted probability of diagnosis, by actual status",
-       subtitle = "Lines mark 0, 0.5 (classification cutoff) and 1",
+  labs(title = ttl_m("fig_m2_pred_prob_by_actual")$title, subtitle = ttl_m("fig_m2_pred_prob_by_actual")$subtitle,
        x = "Predicted probability", y = "Share of rows in group", caption = cap) +
-  theme_course
+  theme_course + theme(strip.text = element_text(face = "bold", hjust = 0, size = 11, margin = margin(t = 4, b = 6)))
 save_fig(fig3, "fig_m2_pred_prob_by_actual", 5.5)
 
 # ---- documentation/model_results.md (numbers only) ----

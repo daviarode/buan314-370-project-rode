@@ -36,6 +36,9 @@ Nothing is done by hand. Every file in `data/processed/` and `output/`, and most
 | 7 | `05_eda_tables.R` | One summary table per exploration sub-question, with counts beside every percentage and groups under 30 flagged. Also the weighted-vs-unweighted check, the correlation matrix and the heat map. | processed data | `output/tables/eda*.csv`, `documentation/eda_results.md`, `output/figures/fig_corr_heatmap.*` | tidyverse, readr, here |
 | 8 | `06_figures.R` | The other 7 report figures. Titles are read from `documentation/figure_titles.csv`, so edits you make there flow into the charts. | processed data, `figure_titles.csv` | `output/figures/fig01…fig10.*` | tidyverse, here |
 | 9 | `07_models.R` | The two models: an ordinary regression for HbA1c and a linear probability model for diagnosed. Also fit measures, the classification table, scenarios, a hand check and 3 check plots. | processed data | `output/tables/model*`, `output/figures/fig_m*`, `documentation/model_results.md` | dplyr, tidyr, ggplot2, scales, readr, tibble, here |
+| 10 | `08_report_assets.R` | Every number, table and text file in the PDF report. It copies your words from the draft without changing them, and prints how many writing slots are filled and the executive summary's word count. | `output/tables/`, processed data, codebook, wrangling log, `report/draft/report_draft.md` | `report/static/` | dplyr, readr, here |
+| 11 | `09_export_html_data.R` | Puts the data and your words into the web page and the README. | `output/tables/`, processed data, `report/draft/report_draft.md` | `docs/index.html`, `output/page_data.json`, `output/tables/explorer_check.csv`, `README.md` | dplyr, readr, jsonlite, here |
+| – | `00_draft.R` | Loaded by 08 and 09. Finds the lines in the draft that are not in the blank template. | draft, `scripts/templates/`, proposal | nothing | here |
 
 Package versions are recorded in `renv.lock`. To reinstall them, run `renv::restore()`, as in step 3 above.
 

@@ -31,7 +31,7 @@ M <- list(
  hba1c_pct = list("Glycohemoglobin (HbA1c)", "%", "LBXGH", "none (as recorded); only people with a result kept, plan step 3", cdc("LBXGH")),
  hba1c_controlled = list("HbA1c under 7% (diagnosed only)", "-", "hba1c_pct, diagnosed", "1 if hba1c_pct < 7, 0 if >= 7, among diagnosed = 1; NA if not diagnosed; plan step 17", "Derived; the 7% cut point is the ADA treatment goal cited in the plan, not a CDC variable."),
  possible_undiagnosed = list("Not diagnosed but HbA1c at or above 6.5%", "-", "hba1c_pct, diagnosed", "1 if diagnosed = 0 and hba1c_pct >= 6.5, else 0; plan step 18", "Derived; the 6.5% cut point is the ADA diagnostic threshold cited in the plan, not a CDC variable. Descriptive only."),
- wt_phlebotomy = list("Phlebotomy 2-year weight", "UNDOCUMENTED", "WTPH2YR", "none (as recorded)", cdc("WTPH2YR")),
+ wt_phlebotomy = list("Phlebotomy 2-year weight", "people represented", "WTPH2YR", "none (as recorded)", paste0(cdc("WTPH2YR"), ". Unit from the CDC NHANES weighting tutorial (https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx): a sample weight is \"a measure of the number of people in the population represented by that sampled person.\"")),
  psu = list("Masked variance pseudo-PSU", "-", "SDMVPSU", "none (as recorded)", cdc("SDMVPSU")),
  strata = list("Masked variance pseudo-stratum", "-", "SDMVSTRA", "none (as recorded)", cdc("SDMVSTRA"))
 )
