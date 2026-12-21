@@ -15,13 +15,15 @@ For the director, create new policies and optimize them based on socioeconomic f
 
 ## Five-part check
 
+_Built by the assistant as course Prompt 1.3 asks: each cell quotes the student's statements, and anything missing is marked EMPTY. The report's data section gives the period, August 2021 to August 2023._
+
 | Part | Descriptive | Predictive | Prescriptive |
 |---|---|---|---|
-| Decision-maker | | | |
-| Decision or need | | | |
-| Outcome measure (units) | | | |
-| Scope (row, population, place, period) | | | |
-| Value | | | |
+| Decision-maker | "For the health director" | "the health director" | "For the director" |
+| Decision or need | "to see which groups are more likely to be diagnosed with diabetes based on their socioeconomic factors" | "to predict which groups to help" | "to decide where more screening should occur or how to help people get more coverage" |
+| Outcome measure (units) | "diagnosis and treatment rates" | "HbA1c is recorded as a number"; "diagnosis, measured in yes or no" | "the number of undiagnosed people found" |
+| Scope (row, population, place, period) | "adults in the US that are 20 or older" (EMPTY: period) | "adults in the US that are 20 or older"; "before any lab test" (EMPTY: period) | "adults in the director’s county" (EMPTY: period) |
+| Value | "in order to better budget for screenings" | "could be used for the health director to predict which groups to help" | "help provide means to get them treated" |
 
 ## Viability scorecard
 
