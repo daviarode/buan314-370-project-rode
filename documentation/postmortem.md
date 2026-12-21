@@ -4,20 +4,20 @@ _Written by the student, without the assistant open (Part 13)._
 
 | Task | Rating | Evidence (prompt log entry) | What I had to supply or catch |
 |---|---|---|---|
-| Brainstorming research questions | | | |
-| Refining the problem statements | | | |
-| Searching for data | | | |
-| Checking data viability | | | |
-| Collecting data and recording provenance | | | |
-| Cleaning and preprocessing | | | |
-| Building the codebook | | | |
-| Exploratory analysis | | | |
-| Prototyping the visualizations | | | |
-| The interactive HTML report | | | |
-| Regression models | | | |
-| Version control and GitHub | | | |
-| The replication package | | | |
-| The static report in LaTeX | | | |
+| Brainstorming research questions | Left more to be desired | hard to get a foundation I find, too vague and broad and has too many frequently asked questions |  |
+| Refining the problem statements | Useful with supervision | helped frame what to add |  |
+| Searching for data | Strong partner | helped me find exactly what I needed |  |
+| Checking data viability | Strong partner | also very strong partner, same reasoning |  |
+| Collecting data and recording provenance | Strong partner |  |  |
+| Cleaning and preprocessing | Useful with supervision |  | have to double check sometimes |
+| Building the codebook | Strong partner |  |  |
+| Exploratory analysis | Left more to be desired | anything with analysis not great |  |
+| Prototyping the visualizations | Strong partner |  |  |
+| The interactive HTML report | Strong partner |  |  |
+| Regression models | Strong partner | strong partner but not for analysis–obviously |  |
+| Version control and GitHub | Strong partner |  |  |
+| The replication package | Strong partner |  |  |
+| The static report in LaTeX | Strong partner |  |  |
 | Preparing the presentation | | | |
 
 ## My answers
