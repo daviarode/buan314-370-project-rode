@@ -2,7 +2,7 @@
 
 ## Three business problem statements (student's own words)
 
-_Final (student's words, verbatim). Per the student on 2026-12-08: the instructor changed the rule in class so that only bare-minimum statements are needed "to go off of", so draft 1 is kept as the final wording. The Prompt 1.4 critique of it is in `statement_critique.md`. The working definitions used by the analysis (targets, row, moment of prediction) are the student's interview choices, listed in `statement_factsheet.md`._
+_Draft 1 (student's words, verbatim), to be replaced. On 2026-12-20 the student reported that the instructor clarified the rule: a few sentences are needed for each statement, not the bare minimum. The student is rewriting all three. The Prompt 1.4 critique of draft 1 is in `statement_critique.md`. The working definitions used by the analysis (targets, row, moment of prediction) are the student's interview choices, listed in `statement_factsheet.md`._
 
 ### Descriptive
 correlation between diabetes diagnosis rates and treatments with socioeconomic factors.
