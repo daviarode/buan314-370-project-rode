@@ -63,3 +63,5 @@ The student wrote the report by voice typing and asked the assistant (Opus) to f
 Section 6 uses the student's own longer version, which they had typed in the executive summary spot before shortening it there. Its only changes are "modules" to "models", a semicolon before "however", and a lowercase "higher-income".
 
 The date on the title page was added by the assistant.
+
+In the AI-use statement, one missing full stop was added after "models".

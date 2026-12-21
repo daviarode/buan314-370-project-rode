@@ -74,5 +74,5 @@ You need R 4.6.1. Package versions are in `renv.lock`, with a readable copy in [
 ## AI-use statement
 
 <!--AI-USE-->
-_To be written by the author._
+I used Claude Code to write the R code that cleaned the data and made the charts, tables, and models. I also used it to build the report layout, web page, and GitHub files. It helped explain the charts and models when I was going through the data and also gave me feedback on my drafts. It checked my spelling and grammar. I chose the topic, approved the cleaning steps, picked the model variables, and wrote all of the report text and analysis. I checked its work by approving the cleaning decisions and chart titles, and also went through the charts one by one to ask about the data, and then made sure that it didn't change any of my wording when it was cleaning up my work.
 <!--/AI-USE-->

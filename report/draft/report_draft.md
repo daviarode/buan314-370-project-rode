@@ -368,4 +368,6 @@ I would also look into more of the screening process as a whole, and how much ea
   - Claude Code: Opus as the lead, with Sonnet assistants for delegated building work. The model for each step is noted in the prompt log.
   - Every request is in `documentation/prompt_log.md`.
   - Checks: 43 validation tests, independent recomputation of key numbers, three predictions worked out by hand, a review of every figure, and your own approval of every cleaning step, predictor and title.
-- ✍️ **YOUR TEXT (Appendix C):**
+
+I used Claude Code to write the R code that cleaned the data and made the charts, tables, and models. I also used it to build the report layout, web page, and GitHub files. It helped explain the charts and models when I was going through the data and also gave me feedback on my drafts. It checked my spelling and grammar. I chose the topic, approved the cleaning steps, picked the model variables, and wrote all of the report text and analysis. I checked its work by approving the cleaning decisions and chart titles, and also went through the charts one by one to ask about the data, and then made sure that it didn't change any of my wording when it was cleaning up my work.
+
