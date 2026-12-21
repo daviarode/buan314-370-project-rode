@@ -1,4 +1,6 @@
-# Diabetes, income and race: NHANES 2021 to 2023
+# Deciding How to Diagnose Diabetes
+
+Diabetes, income and race in NHANES, 2021 to 2023
 
 <!--AUTHOR-->
 Author: Davia Rode
@@ -7,15 +9,15 @@ BUAN 314, Dr. Levkoff, University of San Diego, Fall 2026
 
 ## Problem statements
 
-- **Descriptive:** correlation between diabetes diagnosis rates and treatments with socioeconomic factors.
-- **Predictive:** trying to forecast whether or not a person will have diabetes and get diagnosed and receive treatment based on those factors.
-- **Prescriptive:** better health insurance policies and optimize that based on socioeconomic factors
+- **Descriptive:** For the health director, this compares diagnosis and treatment rates across income, race/ethnicity, and insurance, for adults in the US that are 20 or older. This study is built to give guidance for the health director to see which groups are more likely to be diagnosed with diabetes based on their socioeconomic factors in order to better budget for screenings.
+- **Predictive:** We are predicting two things before any lab test: HbA1c and diagnosis. HbA1c is recorded as a number and is the typical factor when deciding whether an individual has diabetes, for adults in the US that are 20 or older. The second prediction is diagnosis, measured in yes or no. We will predict the likelihood of whether or not an individual receives a diagnosis. These things will be predicted based on age, BMI, income, and race/ethnicity and could be used for the health director to predict which groups to help.
+- **Prescriptive:** For the director, create new policies and optimize them based on socioeconomic factors to create more access for low-income individuals; scope is adults in the director’s county. The goal is to increase the number of undiagnosed people found and help provide means to get them treated. Reallocation of limited budget to decide where more screening should occur or how to help people get more coverage.
 
 ## Links
 
 | What | Where |
 |---|---|
-| Static report (PDF) | _added to `report/` once compiled in Overleaf_ |
+| Static report (PDF) | [report/static_report.pdf](report/static_report.pdf), compiled in Overleaf from [report/static/](report/static/) |
 | Interactive report | [docs/index.html](docs/index.html); web address: https://daviarode.github.io/buan314-370-project-rode/ _(works once GitHub Pages is switched on)_ |
 | Postmortem | [documentation/postmortem.md](documentation/postmortem.md) |
 | Prompt log | [documentation/prompt_log.md](documentation/prompt_log.md); instructions passed to helper models: [documentation/delegated_prompts.md](documentation/delegated_prompts.md) |
