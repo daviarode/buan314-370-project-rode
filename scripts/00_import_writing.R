@@ -22,6 +22,8 @@ while (i <= length(df)) {
     else { s <- if (length(p)) as.vector(adist(x, p)) / pmax(nchar(x), nchar(p)) else 1
       if (min(s) < 0.5) { edits <- c(edits, sprintf("  was: %s\n  now: %s", x, p[which.min(s)])); p <- p[-which.min(s)] } else edits <- c(edits, paste("  removed:", x)) } }
   p <- trimws(sub("\\[WRITE HERE[^]]*\\]", "", p)); p <- p[nzchar(p)]; p <- sub("^[*\u2022\u25e6\u25aa\u2043\u25cf\u25cb\u25a0]\\s+", "- ", p); p <- sub("^([0-9]+[.)])\\s+", "\\1 ", p)
+  st <- grepl("^- (Descriptive|Predictive|Prescriptive): ", p)                       # the statements belong in documentation/proposal.md
+  if (any(st)) { edits <- c(edits, paste("  statement, copy to proposal.md:", p[st])); p <- p[!st] }
   text[[at]] <- c(text[[at]], p); i <- j
 }
 source(here("scripts", "00_draft.R")); tpl <- readLines(here("scripts", "templates", "report_draft_template.md"), encoding = "UTF-8"); out <- character(); k <- "other"

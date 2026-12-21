@@ -1,7 +1,7 @@
 # Diabetes, income and race: NHANES 2021 to 2023
 
 <!--AUTHOR-->
-Author: _name to be added_
+Author: Davia Rode
 <!--/AUTHOR-->
 BUAN 314, Dr. Levkoff, University of San Diego, Fall 2026
 

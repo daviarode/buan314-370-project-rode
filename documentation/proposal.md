@@ -2,16 +2,16 @@
 
 ## Three business problem statements (student's own words)
 
-_Draft 1 (student's words, verbatim), to be replaced. On 2026-12-20 the student reported that the instructor clarified the rule: a few sentences are needed for each statement, not the bare minimum. The student is rewriting all three. The Prompt 1.4 critique of draft 1 is in `statement_critique.md`. The working definitions used by the analysis (targets, row, moment of prediction) are the student's interview choices, listed in `statement_factsheet.md`._
+_Final version, written by the student on 2026-12-20 (spelling and grammar fixes only, listed in `spelling_fixes.md`). It replaces draft 1; the Prompt 1.4 critique of draft 1 is in `statement_critique.md`. The working definitions used by the analysis (targets, row, moment of prediction) are the student's interview choices, listed in `statement_factsheet.md`._
 
 ### Descriptive
-correlation between diabetes diagnosis rates and treatments with socioeconomic factors.
+For the health director, this compares diagnosis and treatment rates across income, race/ethnicity, and insurance, for adults in the US that are 20 or older. This study is built to give guidance for the health director to see which groups are more likely to be diagnosed with diabetes based on their socioeconomic factors in order to better budget for screenings.
 
 ### Predictive
-trying to forecast whether or not a person will have diabetes and get diagnosed and receive treatment based on those factors.
+We are predicting two things before any lab test: HbA1c and diagnosis. HbA1c is recorded as a number and is the typical factor when deciding whether an individual has diabetes, for adults in the US that are 20 or older. The second prediction is diagnosis, measured in yes or no. We will predict the likelihood of whether or not an individual receives a diagnosis. These things will be predicted based on age, BMI, income, and race/ethnicity and could be used for the health director to predict which groups to help.
 
 ### Prescriptive
-better health insurance policies and optimize that based on socioeconomic factors
+For the director, create new policies and optimize them based on socioeconomic factors to create more access for low-income individuals; scope is adults in the director’s county. The goal is to increase the number of undiagnosed people found and help provide means to get them treated. Reallocation of limited budget to decide where more screening should occur or how to help people get more coverage.
 
 ## Five-part check
 
