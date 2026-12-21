@@ -5,11 +5,11 @@ _Written by the student, without the assistant open (Part 13)._
 | Task | Rating | Evidence (prompt log entry) | What I had to supply or catch |
 |---|---|---|---|
 | Brainstorming research questions | Left more to be desired | hard to get a foundation I find, too vague and broad and has too many frequently asked questions |  |
-| Refining the problem statements | Useful with supervision | helped frame what to add |  |
-| Searching for data | Strong partner | helped me find exactly what I needed |  |
+| Refining the problem statements | Useful with supervision | helped frame what to add, helped me narrow down (entries 6, 43) | I came up with research question idea, and then I wrote my problem statements |
+| Searching for data | Strong partner | helped me find exactly what I needed (entry 6) | I picked NHANES |
 | Checking data viability | Strong partner | also very strong partner, same reasoning |  |
 | Collecting data and recording provenance | Strong partner |  |  |
-| Cleaning and preprocessing | Useful with supervision |  | have to double check sometimes |
+| Cleaning and preprocessing | Useful with supervision | stopped script because original count was wrong (entry 16) | have to double check sometimes |
 | Building the codebook | Strong partner |  |  |
 | Exploratory analysis | Left more to be desired | anything with analysis not great |  |
 | Prototyping the visualizations | Strong partner |  |  |
@@ -17,8 +17,8 @@ _Written by the student, without the assistant open (Part 13)._
 | Regression models | Strong partner | strong partner but not for analysis–obviously |  |
 | Version control and GitHub | Strong partner |  |  |
 | The replication package | Strong partner |  |  |
-| The static report in LaTeX | Strong partner |  |  |
-| Preparing the presentation | | | |
+| The static report in LaTeX | Useful with supervision | (entries 45, 46) | had to ask to undo wording changes and change layout |
+| Preparing the presentation | Not rated | Presentation waived by the instructor, as I reported in entry 34 |  |
 
 ## My answers
 

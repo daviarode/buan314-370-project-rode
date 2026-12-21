@@ -2,7 +2,7 @@
 
 **Deadline:** extended to today, 2026-12-20 (as reported by the student; exact time not known). **Presentation waived** by the instructor (as reported by the student); whether the slides PDF is still wanted is not confirmed.
 
-**Student is now writing**, following a private checklist (context/MY_CHECKLIST.md): proposal five-part table, eda_plan columns, report/draft/report_draft.md (21 slots), postmortem.
+**Status, 2026-12-20 evening:** report, web page, README, proposal tables and exploration plan complete. The Overleaf PDF is `report/static_report.pdf`. Pushed; GitHub Pages is live from `/docs`; fresh-copy test passed on the same computer. The postmortem has the student's ratings and answers; some evidence cells are empty.
 
 ## Done
 - Environment: R 4.6.1, git 2.39. Installed R pkgs renv, janitor, plotly, here, kableExtra, jsonlite, digest. TinyTeX at ~/Library/TinyTeX (pdflatex works).
@@ -23,9 +23,9 @@
 - License, citation and weight unit settled from CDC pages. Helper-model instructions exported to `documentation/delegated_prompts.md`.
 
 ## Next
-1. Student types in a private Google Doc, "My diabetes report (BUAN 314)", in their own Drive (find it with the Drive connector). To bring the text in: export as text/plain, run `scripts/00_import_writing.R <file>`, then 08 and 09. Never recreate that Doc: it holds their writing. `report/draft/MY REPORT.rtfd` is an unused earlier copy. Student: 21 slots in the draft, full name, proposal five-part table, eda_plan columns, postmortem (no AI).
-2. Student approval still needed: titles of the three model figures (figure_titles.csv), web-page plan, push, GitHub Pages (main, /docs).
-3. Then: list-only review (Prompts 6.3, 8.5), number audit (10.2), Overleaf upload and PDF into `report/`, fresh-copy test (9.3), published-page check (11.6), evidence tally (13.1).
+1. Student submits the repository link and confirms where (Canvas had no assignment when checked on 2026-12-08).
+2. Optional: finish the postmortem's empty cells; confirm whether slides are wanted.
+3. If report text changes: run `00_import_writing.R`, 08 and 09, compile in Overleaf again, replace the PDF.
 
 ## Milestone status (2026-12-08)
 - M1/M2 done (statements = draft 1 kept per instructor's in-class change; scorecard GO; repo live; provenance).
@@ -33,10 +33,8 @@
 - M3 done: data/processed/nhanes_diabetes_adults.{csv,rds} 5,767 x 21; codebook; wrangling log; 43/43 validation. Pushed (c7b1acd).
 
 ## Open questions
-- Fresh-copy test not run (needs a push first).
-- Student's full name (README/report) still pending; Overleaf account exists?
-- Exact due time and submission location (Canvas has no assignment) → draft email to Dr. Levkoff.
-- Chrome blocked a second automatic download (case-study R examples + Overleaf guide HTML); optional.
+- Exact due time and where to submit.
+- Whether the slides PDF was waived with the presentation.
 
 ## Decisions
 - Repo: https://github.com/daviarode/buan314-370-project-rode (public), git identity daviarode / noreply email. Raw NHANES files committed (student chose to keep them in).
