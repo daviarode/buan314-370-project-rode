@@ -3,19 +3,30 @@
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern}
+\usepackage{lmodern}\renewcommand{\rmdefault}{ptm}
+\usepackage[scaled=0.9]{helvet}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,array,booktabs,longtable,graphicx,xcolor,float}
 \usepackage[numbers]{natbib}
-\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{4B0F6B}
+\usepackage[colorlinks,linkcolor=accent,urlcolor=accent,citecolor=accent]{hyperref}
 \graphicspath{{figures/}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
 \setlength{\emergencystretch}{2em}\setlength{\abovecaptionskip}{4pt}\setlength{\belowcaptionskip}{4pt}
 \setlength{\textfloatsep}{10pt plus 3pt}\setlength{\intextsep}{8pt plus 3pt}\setlength{\floatsep}{8pt plus 3pt}
 \renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.75}
 \setcounter{topnumber}{3}\setcounter{totalnumber}{4}
+% headings in the accent color, small bold caption labels
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{16pt plus 3pt}{5pt}{\sffamily\Large\bfseries\color{accent}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{11pt plus 3pt}{3pt}{\sffamily\large\bfseries}}
+\renewcommand{\@makecaption}[2]{\vskip\abovecaptionskip{\centering\small\textbf{#1.} #2\par}\vskip\belowcaptionskip}
+\renewcommand{\l@section}{\@dottedtocline{1}{0pt}{1.6em}}
+\makeatother
+\setcounter{tocdepth}{1}
+\newcommand{\docs}{https://github.com/daviarode/buan314-370-project-rode/blob/main/documentation}
 \newcommand{\blankslot}[1]{\textcolor{red}{[Student text to come: #1]}}
-\newcommand{\fig}[4]{\begin{figure}[htbp]\centering\includegraphics[width=#1\textwidth]{#2}\caption{#3}\label{fig:#4}\end{figure}}
+\newcommand{\fig}[4]{\begin{figure}[!htbp]\centering\includegraphics[width=#1\textwidth]{#2}\caption{#3}\label{fig:#4}\end{figure}}
 \input{numbers}
 \input{text/title}
 \begin{document}
