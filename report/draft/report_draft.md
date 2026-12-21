@@ -291,7 +291,7 @@ This is an invented bike-share case from the course handout. It isn't about your
 
 ## References
 - The assistant formats these.
-- **Data citation:** CDC/NCHS, NHANES August 2021 – August 2023. The exact citation wording CDC requests is UNVERIFIED in `data_provenance.md`; check it before submission.
+- **Data citation:** CDC/NCHS, NHANES August 2021 – August 2023. The wording follows CDC's citation page (see `data_provenance.md`).
 - ✍️ Add anything else you relied on.
 
 ## Appendices

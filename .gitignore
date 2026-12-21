@@ -41,3 +41,6 @@ data/raw/checksums.csv
 
 # local preview of the unfinished report
 report/draft_preview.pdf
+
+# the document the student types in; its text is copied into report_draft.md
+report/draft/MY REPORT.rtfd/
