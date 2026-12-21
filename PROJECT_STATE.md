@@ -1,8 +1,8 @@
 # PROJECT_STATE (updated 2026-12-20)
 
-**DEADLINE RISK:** the working due date (Mon 12/14) has passed and was never confirmed. Late work scores zero unless excused in advance. Student to ask Dr. Levkoff.
+**Deadline:** extended to today, 2026-12-20 (as reported by the student; exact time not known). **Presentation waived** by the instructor (as reported by the student); whether the slides PDF is still wanted is not confirmed.
 
-**Student is now writing**, following a private checklist (context/MY_CHECKLIST.md): proposal five-part table, eda_plan columns, report/draft/report_draft.md (21 slots), postmortem, recording.
+**Student is now writing**, following a private checklist (context/MY_CHECKLIST.md): proposal five-part table, eda_plan columns, report/draft/report_draft.md (21 slots), postmortem.
 
 ## Done
 - Environment: R 4.6.1, git 2.39. Installed R pkgs renv, janitor, plotly, here, kableExtra, jsonlite, digest. TinyTeX at ~/Library/TinyTeX (pdflatex works).
