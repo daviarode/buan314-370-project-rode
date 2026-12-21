@@ -18,7 +18,7 @@ BUAN 314, Dr. Levkoff, University of San Diego, Fall 2026
 | What | Where |
 |---|---|
 | Static report (PDF) | [report/static_report.pdf](report/static_report.pdf), compiled in Overleaf from [report/static/](report/static/) |
-| Interactive report | [docs/index.html](docs/index.html); web address: https://daviarode.github.io/buan314-370-project-rode/ _(works once GitHub Pages is switched on)_ |
+| Interactive report | [docs/index.html](docs/index.html); web address: https://daviarode.github.io/buan314-370-project-rode/ |
 | Postmortem | [documentation/postmortem.md](documentation/postmortem.md) |
 | Prompt log | [documentation/prompt_log.md](documentation/prompt_log.md); instructions passed to helper models: [documentation/delegated_prompts.md](documentation/delegated_prompts.md) |
 
