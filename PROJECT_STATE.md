@@ -23,7 +23,7 @@
 - License, citation and weight unit settled from CDC pages. Helper-model instructions exported to `documentation/delegated_prompts.md`.
 
 ## Next
-1. Student types in `report/draft/MY REPORT.rtfd` (TextEdit); then run `scripts/00_import_writing.R`, 08, 09. Never regenerate MY REPORT.rtfd: it holds their writing. Student: 21 slots in the draft, full name, proposal five-part table, eda_plan columns, postmortem (no AI).
+1. Student types in a private Google Doc, "My diabetes report (BUAN 314)", in their own Drive (find it with the Drive connector). To bring the text in: export as text/plain, run `scripts/00_import_writing.R <file>`, then 08 and 09. Never recreate that Doc: it holds their writing. `report/draft/MY REPORT.rtfd` is an unused earlier copy. Student: 21 slots in the draft, full name, proposal five-part table, eda_plan columns, postmortem (no AI).
 2. Student approval still needed: titles of the three model figures (figure_titles.csv), web-page plan, push, GitHub Pages (main, /docs).
 3. Then: list-only review (Prompts 6.3, 8.5), number audit (10.2), Overleaf upload and PDF into `report/`, fresh-copy test (9.3), published-page check (11.6), evidence tally (13.1).
 

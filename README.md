@@ -58,7 +58,7 @@ You need R 4.6.1. Package versions are in `renv.lock`, with a readable copy in [
 |---|---|---|---|---|
 | `00_style.R` | Sets the shared chart style and colors; loaded by later scripts | nothing | `docs/colors.json`, palette figure | tidyverse, jsonlite, farver, ragg |
 | `00_draft.R` | Reads the author's text from the draft without changing it; loaded by 08 and 09 | draft, blank template, proposal | nothing | none |
-| `00_import_writing.R` | Copies the author's text from their typing document into the draft; run by hand on a Mac, not by `run_all.R` | the author's document, blank templates | `report/draft/report_draft.md` | none |
+| `00_import_writing.R` | Copies the author's text from their Google Doc into the draft; run by hand, not by `run_all.R` | plain-text export of the Google Doc, blank templates | `report/draft/report_draft.md` | none |
 | `01_download.R` | Downloads the CDC files and records checksums | CDC website | `data/raw/`, `data_provenance.md` | haven, digest |
 | `01b_inspect_and_screen.R` | Inspects the variables and screens correlations | `data/raw/` | `data_inspection.md`, `correlation_screen.md` | haven, dplyr, tidyr |
 | `02_audit.R` | Lists data problems without fixing any | `data/raw/` | `data_audit.md` | haven, dplyr |
